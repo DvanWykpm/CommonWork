@@ -1,0 +1,29 @@
+name: CloseLoop MVP checks
+on:
+  pull_request:
+    paths:
+      - "closeloop-mvp/**"
+      - ".github/workflows/closeloop-mvp-check.yml"
+  push:
+    branches:
+      - main
+      - feature/closeloop-mvp
+    paths:
+      - "closeloop-mvp/**"
+      - ".github/workflows/closeloop-mvp-check.yml"
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check JavaScript syntax
+        run: node --check closeloop-mvp/app.js
+      - name: Check required MVP files
+        run: |
+          test -s closeloop-mvp/index.html
+          test -s closeloop-mvp/styles.css
+          test -s closeloop-mvp/app.js
+          test -s closeloop-mvp/README.md
