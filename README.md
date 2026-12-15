@@ -9,11 +9,12 @@ The organisation is designed to begin lean: clear responsibilities, documented w
 ## Start here
 
 1. Read the [Charter](CHARTER.md).
-2. Understand the [Founder Office](FOUNDER-OFFICE.md).
+2. Understand the [Founder Office](FOUNDER-OFFICE.md) and [Founder Command Protocol](FOUNDER-COMMAND-PROTOCOL.md).
 3. Follow the [Guardrails](GUARDRAILS.md).
 4. Review the [portfolio register](portfolio/venture-register.md) and [priorities](portfolio/priorities.md).
 5. Use the [task register](operations/task-register.md) to track work.
-6. Use the [task brief template](templates/task-brief.md) to commission assignments.
+6. Use the [task brief](templates/task-brief.md) and [department handoff](templates/department-handoff.md) templates.
+7. Review [project execution](operations/project-execution.md) and [knowledge management](knowledge/knowledge-management.md).
 
 ## Operating structure
 
@@ -40,18 +41,20 @@ Previous projects, including SmartMarks and 7TEN, may be referenced as examples 
 
 ## Current stage
 
-**Foundation v1 — operating framework.** The dashboard and automation layer are intentionally deferred until the underlying processes have been used and improved.
+**Foundation v2 — operating system ready for pilot.** The command, assignment, execution, quality and knowledge protocols are documented. The first real assignment will test the workflow. Dashboard and automation remain deferred until actual usage establishes requirements.
 
 ## Repository map
 
-- `CHARTER.md` — purpose, principles and structure.
-- `FOUNDER-OFFICE.md` — coordination and execution process.
-- `GUARDRAILS.md` — authority, approvals and safety boundaries.
-- `departments/` — specialist department mandates.
-- `portfolio/` — venture register and priorities.
-- `operations/` — task and approval records.
-- `templates/` — reusable work formats.
-- `knowledge/` — research foundations and organisational learning.
+- CHARTER.md — purpose, principles and structure.
+- FOUNDER-OFFICE.md — central coordination function.
+- FOUNDER-COMMAND-PROTOCOL.md — how founder instructions are handled.
+- GUARDRAILS.md — authority, approvals and safety boundaries.
+- departments/ — seven specialist department mandates.
+- portfolio/ — venture register and priorities.
+- operations/ — task, assignment, execution, QA and reporting procedures.
+- ventures/_template/ — reusable venture workspace.
+- templates/ — reusable briefs, handoffs and reports.
+- knowledge/ — research foundations, knowledge management and lessons.
 
 ## Change control
 
