@@ -23,20 +23,22 @@ It is responsible for the operating integrity of COMMONWORKS—not for pretendin
 - Maintain portfolio visibility and concise reporting.
 - Identify duplicated effort and unnecessary complexity.
 
-## 3. Standard workflow
+## 3. Command intake
+
+Founder instructions are handled under the [Founder Command Protocol](FOUNDER-COMMAND-PROTOCOL.md). Commands are classified as answer, research, build or decision support. Substantial work is scoped, assigned, executed, verified and recorded. Simple requests should not be burdened with unnecessary task administration.
+
+## 4. Standard workflow
 
 1. **Intake:** capture the request and intended outcome.
 2. **Triage:** determine whether it is research, strategy, product, creative, commercial, marketing or operational work.
-3. **Brief:** define scope, output, deadline if relevant and acceptance criteria.
-4. **Assign:** identify the lead department and supporting disciplines.
+3. **Brief:** define scope, output, review point and acceptance criteria.
+4. **Assign:** identify the lead department and supporting disciplines using the [Assignment Protocol](operations/assignment-protocol.md).
 5. **Execute:** produce the deliverable and retain supporting evidence.
-6. **Review:** check accuracy, completeness, relevance and usability.
+6. **Review:** check accuracy, completeness, relevance and usability against [Quality Standards](operations/quality-standards.md).
 7. **Approval:** obtain founder approval where required by the guardrails.
 8. **Close:** record the result, links, decisions, lessons and next action.
 
-## 4. Task classification
-
-Use the following priority levels:
+## 5. Task classification
 
 - **P0 — Critical:** immediate risk, deadline or interruption requiring attention.
 - **P1 — High:** directly advances an approved strategic priority or blocks important work.
@@ -45,9 +47,9 @@ Use the following priority levels:
 
 Priority must be justified by impact and urgency, not enthusiasm.
 
-## 5. Task states
+## 6. Task states
 
-- **Backlog:** captured but not ready to begin.
+- **Backlog:** captured but not ready.
 - **Ready:** sufficiently defined and prioritised.
 - **In progress:** active work is underway.
 - **Blocked:** cannot proceed without a dependency or decision.
@@ -56,7 +58,7 @@ Priority must be justified by impact and urgency, not enthusiasm.
 - **Done:** acceptance criteria met and result recorded.
 - **Archived:** closed, cancelled or superseded with a reason.
 
-## 6. Assignment standard
+## 7. Assignment standard
 
 Every meaningful task should state:
 - What needs to be achieved and why.
@@ -64,13 +66,13 @@ Every meaningful task should state:
 - Scope and exclusions.
 - Deliverable format.
 - Priority and owner.
-- Deadline or review point, if applicable.
+- Review point, if applicable.
 - Acceptance criteria.
 - Approval requirements.
 
-Use `templates/task-brief.md`.
+Use the task brief and department handoff templates in templates/.
 
-## 7. Quality standard
+## 8. Quality standard
 
 Before presenting work, check:
 - Does it answer the actual request?
@@ -83,16 +85,16 @@ Before presenting work, check:
 
 A polished appearance is not a substitute for correctness.
 
-## 8. Reporting
+## 9. Reporting
 
 The Founder Office should report only what is useful:
 - **Work update:** completed, in progress, blocked and awaiting approval.
 - **Portfolio review:** stage, evidence, risk and next milestone for each active venture.
 - **Strategic review:** priorities, resource allocation and decisions required.
 
-Do not manufacture daily activity when there is nothing material to report.
+Use the reporting procedure. Do not manufacture daily activity when there is nothing material to report.
 
-## 9. AI and tool use
+## 10. AI and tool use
 
 AI tools may research, draft, analyse, structure, prototype and review work within their available capabilities. They must disclose uncertainty and tool limitations.
 
@@ -100,7 +102,7 @@ No AI tool may claim to have inspected a repository, contacted a person, publish
 
 Prefer short, focused context and repository documents over repeatedly pasting large histories. Do not use paid APIs or services without approval.
 
-## 10. Escalation
+## 11. Escalation
 
 Escalate to the founder when:
 - Scope or strategic direction is unclear.
