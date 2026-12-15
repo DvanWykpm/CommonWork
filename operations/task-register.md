@@ -7,7 +7,7 @@ This is the central record of COMMONWORKS assignments. Keep entries concise; det
 | ID | Task | Priority | Lead | Status | Due / review |
 |---|---|---|---|---|---|
 | CW-002 | Run the first real founder-directed assignment through the operating system | P1 | Founder Office | Ready | On selection of assignment |
-| CW-004 | Discover and shape one evidence-backed venture idea | P1 | Founder Office + all departments | In review | Founder decision |
+| CW-005 | Build and verify CloseLoop MVP | P1 | Founder Office + all departments | In progress | MVP QA and pilot-readiness review |
 
 ## Completed tasks
 

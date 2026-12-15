@@ -4,22 +4,33 @@
   "updated": "2026-12-15",
   "source_of_truth": "https://github.com/DvanWykpm/CommonWork",
   "portfolio": {
-    "active_ventures": [],
-    "policy": "Clean slate. Historical projects are not active ventures unless explicitly admitted by the founder."
+    "active_ventures": [
+      "CloseLoop"
+    ],
+    "policy": "CloseLoop is the first active discovery/build project. Its commercial demand remains unvalidated; historical projects remain references only."
   },
   "focus": {
-    "title": "Discover and shape one evidence-backed venture idea.",
-    "description": "Cross-department swarm is evaluating customer problems, commercial potential, R0 feasibility and a no-spend validation route."
+    "title": "Build and verify the CloseLoop MVP.",
+    "description": "A local-first revenue desk prototype is under development. The next gates are functional QA, customer discovery approval and a controlled pilot."
   },
   "tasks": [
+    {
+      "id": "CW-005",
+      "title": "Build and verify CloseLoop MVP",
+      "priority": "P1",
+      "lead": "Founder Office + all departments",
+      "status": "In progress",
+      "review": "MVP QA and pilot-readiness review",
+      "detail": "Build, test and prepare the CloseLoop revenue desk prototype. All departments contribute workstreams."
+    },
     {
       "id": "CW-004",
       "title": "Discover and shape one evidence-backed venture idea",
       "priority": "P1",
       "lead": "Founder Office + all departments",
-      "status": "In review",
-      "review": "Founder decision",
-      "detail": "Discovery report drafted. Provisional concept: CloseLoop managed admin desk. Awaiting approval for customer validation; no active venture admitted."
+      "status": "Done",
+      "review": "Discovery report",
+      "detail": "Selected CloseLoop and completed evidence-backed opportunity discovery."
     },
     {
       "id": "CW-002",
@@ -190,9 +201,22 @@
     [
       "Protected multi-provider orchestration",
       "Future phase"
+    ],
+    [
+      "CloseLoop local-first MVP prototype",
+      "In progress"
+    ],
+    [
+      "Functional QA and validation pilot",
+      "Ready"
     ]
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "title": "CloseLoop MVP project started",
+      "detail": "Founder authorised the venture. Prototype and project workspace created on feature/closeloop-mvp; MVP remains local-only and unvalidated."
+    },
     {
       "date": "2026-12-15",
       "title": "CW-004 discovery report prepared",
