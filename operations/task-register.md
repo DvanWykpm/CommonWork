@@ -13,6 +13,7 @@ This is the central record of COMMONWORKS assignments. Keep entries concise; det
 | ID | Task | Lead | Outcome |
 |---|---|---|---|
 | CW-001 | Establish COMMONWORKS Foundation v1 and v2 repository operating framework | Founder Office | Governance, departments, operating procedures, templates and venture workspace committed to GitHub |
+| CW-003 | Build COMMONWORKS dashboard and integration foundation | Product & Technology | Responsive repository-backed dashboard, workboard, 14 defined specialist roles across seven departments, command wrapper, portfolio view, growth recommendations, AI efficiency policy, provider-independent orchestration specification and GitHub Pages workflow committed |
 
 ## Task status definitions
 
@@ -34,7 +35,7 @@ This is the central record of COMMONWORKS assignments. Keep entries concise; det
 
 ## Adding a task
 
-1. Assign a unique ID, for example CW-003.
+1. Assign a unique ID, for example CW-004.
 2. Create a task brief using templates/task-brief.md when the work is substantial.
 3. Set priority, lead department, status and expected outcome.
 4. Record dependencies and approval needs.
