@@ -8,7 +8,6 @@ This is the central record of COMMONWORKS assignments. Keep entries concise; det
 |---|---|---|---|---|---|
 | CW-002 | Run the first real founder-directed assignment through the operating system | P1 | Founder Office | Ready | On selection of assignment |
 | CW-005 | Build and verify CloseLoop MVP | P1 | Founder Office + all departments | In progress | MVP QA and pilot-readiness review |
-| CW-004 | Discover and shape one evidence-backed venture idea | P1 | Founder Office + all departments | Done | CloseLoop selected and brief completed |
 
 ## Completed tasks
 
