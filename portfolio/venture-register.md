@@ -16,7 +16,7 @@ _No ventures have been admitted._
 
 | ID | Venture | Stage | Owner | Next milestone | Status |
 |---|---|---|---|---|---|
-| — | — | — | — | — | — |
+| CloseLoop (provisional) | Managed admin desk for small service businesses; test whether owners will pay for job-to-payment workflow support | South African SME cash-flow and admin research; competitor review; 10 owner interviews; 2 paid-pilot commitments | Pending | In evaluation — not admitted |
 
 ## Incubation / evaluation
 
