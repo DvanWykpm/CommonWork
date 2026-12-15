@@ -1,0 +1,198 @@
+{
+  "organisation": "COMMONWORKS",
+  "version": "1.0",
+  "updated": "2026-12-15",
+  "source_of_truth": "https://github.com/DvanWykpm/CommonWork",
+  "portfolio": {
+    "active_ventures": [],
+    "policy": "Clean slate. Historical projects are not active ventures unless explicitly admitted by the founder."
+  },
+  "focus": {
+    "title": "Run the first real founder-directed assignment through the operating system.",
+    "description": "The core framework is documented. Test the workflow in practice, identify friction and refine the process before expanding automation."
+  },
+  "tasks": [
+    {
+      "id": "CW-002",
+      "title": "Run the first real founder-directed assignment through the operating system",
+      "priority": "P1",
+      "lead": "Founder Office",
+      "status": "Ready",
+      "review": "On selection of assignment",
+      "detail": "Test intake, triage, assignment, execution, quality review and closeout using the next real founder instruction."
+    },
+    {
+      "id": "CW-003",
+      "title": "Build the COMMONWORKS dashboard and integration foundation",
+      "priority": "P1",
+      "lead": "Product & Technology",
+      "status": "In progress",
+      "review": "Initial implementation",
+      "detail": "Deliver the repository-backed control room, agent role directory, command wrapper, operating architecture and deployment workflow."
+    }
+  ],
+  "departments": [
+    {
+      "id": "research",
+      "name": "Research & Intelligence",
+      "icon": "⌕",
+      "purpose": "Evidence, markets, competitors and external intelligence",
+      "agents": [
+        [
+          "Research Lead",
+          "Owns research briefs, source quality and synthesis."
+        ],
+        [
+          "Market Intelligence Analyst",
+          "Maps markets, customers, competitors and trends."
+        ]
+      ]
+    },
+    {
+      "id": "strategy",
+      "name": "Business Strategy",
+      "icon": "◇",
+      "purpose": "Direction, business models and strategic choices",
+      "agents": [
+        [
+          "Strategy Lead",
+          "Frames decisions, options, trade-offs and strategic plans."
+        ],
+        [
+          "Business Model Analyst",
+          "Tests business models, assumptions and commercial logic."
+        ]
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Product & Technology",
+      "icon": "⌘",
+      "purpose": "Product design, systems, software and technical delivery",
+      "agents": [
+        [
+          "Product Lead",
+          "Turns problems into product requirements and roadmaps."
+        ],
+        [
+          "Software Architect",
+          "Designs maintainable systems and integration boundaries."
+        ],
+        [
+          "Builder / Engineer",
+          "Implements and tests product and automation changes."
+        ]
+      ]
+    },
+    {
+      "id": "creative",
+      "name": "Creative & Design",
+      "icon": "▧",
+      "purpose": "Brand systems, visual communication and experience",
+      "agents": [
+        [
+          "Creative Director",
+          "Sets creative direction and maintains consistency."
+        ],
+        [
+          "Product & Visual Designer",
+          "Designs interfaces, identity systems and visual assets."
+        ]
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Commercial",
+      "icon": "▤",
+      "purpose": "Financial models, unit economics and commercial discipline",
+      "agents": [
+        [
+          "Finance Lead",
+          "Owns financial analysis, budgets and financial controls."
+        ],
+        [
+          "Commercial Analyst",
+          "Evaluates pricing, revenue models and commercial viability."
+        ]
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing & Distribution",
+      "icon": "↗",
+      "purpose": "Positioning, acquisition, channels and growth",
+      "agents": [
+        [
+          "Marketing Lead",
+          "Builds positioning, go-to-market and channel strategy."
+        ],
+        [
+          "Growth Analyst",
+          "Evaluates acquisition, conversion, retention and experiments."
+        ]
+      ]
+    },
+    {
+      "id": "operations",
+      "name": "Operations & Quality Assurance",
+      "icon": "◎",
+      "purpose": "Delivery systems, quality, risk and organisational learning",
+      "agents": [
+        [
+          "Operations Lead",
+          "Coordinates workflows, capacity, dependencies and reporting."
+        ],
+        [
+          "Quality & Risk Reviewer",
+          "Checks evidence, deliverables, controls and material risks."
+        ]
+      ]
+    }
+  ],
+  "milestones": [
+    [
+      "Governance and operating charter",
+      "Complete"
+    ],
+    [
+      "Founder Office command protocol",
+      "Complete"
+    ],
+    [
+      "Department mandates and handoffs",
+      "Complete"
+    ],
+    [
+      "Task and project execution procedures",
+      "Complete"
+    ],
+    [
+      "Knowledge management framework",
+      "Complete"
+    ],
+    [
+      "First real operating pilot",
+      "Ready"
+    ],
+    [
+      "Dashboard and command wrapper",
+      "In progress"
+    ],
+    [
+      "Protected multi-provider orchestration",
+      "Future phase"
+    ]
+  ],
+  "activity": [
+    {
+      "date": "2026-12-15",
+      "title": "Dashboard implementation initiated",
+      "detail": "The repository-backed Founder Office dashboard is being built as the next foundation workstream."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Operating foundation v2 established",
+      "detail": "Command, assignment, execution, quality and knowledge protocols are documented."
+    }
+  ]
+}
