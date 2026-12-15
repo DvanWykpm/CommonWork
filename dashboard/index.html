@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#9e2028"><meta name="description" content="COMMONWORKS Founder Office — work, agents, projects and decisions.">
+  <title>COMMONWORKS — Founder Office</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">C<span>.</span></span><span class="brand-copy"><b>COMMONWORKS</b><small>FOUNDER OFFICE</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav class="nav">
+      <button class="nav-item active" data-view="overview"><span>◫</span> Overview</button>
+      <button class="nav-item" data-view="work"><span>▤</span> Workboard <i id="work-count">2</i></button>
+      <button class="nav-item" data-view="agents"><span>▦</span> Agent cubicles</button>
+      <button class="nav-item" data-view="projects"><span>⌑</span> Projects</button>
+      <button class="nav-item" data-view="intelligence"><span>⌁</span> Growth intelligence</button>
+    </nav>
+    <div class="side-label side-label-tools">SYSTEM</div>
+    <nav class="nav">
+      <button class="nav-item" data-view="command"><span>↗</span> Command centre</button>
+      <button class="nav-item" data-view="usage"><span>◴</span> AI efficiency</button>
+      <button class="nav-item" data-view="activity"><span>◷</span> Activity & alerts</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="system-status"><span class="status-dot"></span><span><b>Repository connected</b><small>Static / GitHub-backed</small></span></div>
+      <a class="repo-link" href="https://github.com/DvanWykpm/CommonWork" target="_blank" rel="noreferrer">Open source repository ↗</a>
+      <div class="version">COMMONWORKS OS <span>v1.0</span></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+      <div class="breadcrumb">COMMONWORKS <span>/</span> <b id="crumb">Overview</b></div>
+      <div class="top-actions"><span class="live-label"><span class="status-dot"></span> SYSTEM READY</span><button class="icon-button" data-go="activity" aria-label="Notifications">♧<em id="alert-dot"></em></button><div class="avatar">F</div></div>
+    </header>
+    <div class="content">
+      <section class="view active" id="view-overview">
+        <div class="page-heading"><div><div class="eyebrow">FOUNDER OFFICE / CONTROL ROOM</div><h1>Good work starts with <span>clarity.</span></h1><p class="subhead">A live view of what COMMONWORKS is building, what needs attention and where work stands.</p></div><button class="primary-button" data-go="command">＋ New assignment</button></div>
+        <div class="metrics">
+          <article class="metric"><span class="metric-label">OPEN ASSIGNMENTS</span><strong id="metric-open">02</strong><small>Recorded in task register</small></article>
+          <article class="metric"><span class="metric-label">IN PROGRESS</span><strong id="metric-progress">00</strong><small>Verified active work</small></article>
+          <article class="metric"><span class="metric-label">ACTIVE VENTURES</span><strong id="metric-ventures">00</strong><small>Clean-slate portfolio</small></article>
+          <article class="metric"><span class="metric-label">AGENT ROLES</span><strong id="metric-agents">14</strong><small>Configured specialist roles</small></article>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">EXECUTION</div><h2>Work in motion</h2></div><button class="text-button" data-go="work">View workboard →</button></div>
+        <div class="work-layout">
+          <div class="panel work-panel"><div class="panel-head"><div><b>Current assignments</b><small>From the central task register</small></div><span class="tiny-tag">SOURCE OF TRUTH</span></div><div id="overview-tasks" class="task-list"></div></div>
+          <div class="panel focus-panel"><div class="eyebrow">FOUNDER FOCUS</div><h3 id="focus-title">Establish the operating rhythm.</h3><p id="focus-copy">Run the first real assignment through the documented workflow, then refine the system using evidence.</p><div class="focus-line"><span>Current organisational priority</span><span class="priority-pill">P1</span></div><button class="outline-button" data-go="command">Issue a command ↗</button></div>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">ORGANISATION</div><h2>Specialist departments</h2></div><button class="text-button" data-go="agents">Explore agent cubicles →</button></div>
+        <div class="department-grid" id="department-preview"></div>
+        <div class="section-heading"><div><div class="eyebrow">CONTINUOUS IMPROVEMENT</div><h2>Signals worth attention</h2></div><button class="text-button" data-go="intelligence">Open intelligence →</button></div>
+        <div class="insight-strip" id="overview-insights"></div>
+        <footer class="footer"><span>COMMONWORKS / BUILT FOR EXECUTION</span><span id="last-updated">DATA CHECK PENDING</span></footer>
+      </section>
+      <section class="view" id="view-work">
+        <div class="page-heading"><div><div class="eyebrow">EXECUTION MANAGEMENT</div><h1>Workboard<span>.</span></h1><p class="subhead">Assignments move through a visible, auditable delivery process.</p></div><button class="primary-button" data-go="command">＋ Create assignment</button></div>
+        <div class="board-summary" id="board-summary"></div><div class="kanban" id="kanban"></div>
+        <div class="note">Task status is read from the repository register. Use the command centre to prepare new work; task records are committed through the Founder Office, not written directly by this static page.</div>
+      </section>
+      <section class="view" id="view-agents">
+        <div class="page-heading"><div><div class="eyebrow">PEOPLE & CAPABILITY</div><h1>Agent cubicles<span>.</span></h1><p class="subhead">Individual specialist roles, grouped by department. These are configured roles—not claims of autonomous background execution.</p></div><span class="count-chip" id="agent-total">14 ROLES</span></div>
+        <div class="agent-toolbar"><input id="agent-search" type="search" placeholder="Find an agent or capability…"><select id="department-filter"><option value="all">All departments</option></select></div><div id="agent-groups" class="agent-groups"></div>
+      </section>
+      <section class="view" id="view-projects">
+        <div class="page-heading"><div><div class="eyebrow">PORTFOLIO MANAGEMENT</div><h1>Projects & ventures<span>.</span></h1><p class="subhead">A clear distinction between organisational projects and approved ventures.</p></div></div>
+        <div class="project-banner"><div><div class="eyebrow">PORTFOLIO STATUS</div><h2>No active ventures.</h2><p>COMMONWORKS is operating from a clean slate. Historical projects are not treated as active ventures.</p></div><div class="empty-orbit">00</div></div>
+        <div class="section-heading"><div><div class="eyebrow">ORGANISATIONAL BUILD</div><h2>Foundation milestones</h2></div></div><div class="milestone-list" id="milestones"></div>
+      </section>
+      <section class="view" id="view-intelligence">
+        <div class="page-heading"><div><div class="eyebrow">SYSTEM LEARNING</div><h1>Growth intelligence<span>.</span></h1><p class="subhead">Recommendations to improve throughput, quality and capability—grounded in the records available.</p></div><span class="count-chip">RULE-BASED V1</span></div>
+        <div class="intelligence-intro"><b>How recommendations work</b><p>Version one evaluates repository records and documented operating rules. It does not invent performance data or claim to have observed agent behaviour. Provider-backed analysis can be added later.</p></div>
+        <div id="growth-recommendations" class="recommendation-list"></div>
+      </section>
+      <section class="view" id="view-command">
+        <div class="page-heading"><div><div class="eyebrow">FOUNDER → FOUNDER OFFICE</div><h1>Command centre<span>.</span></h1><p class="subhead">Describe the outcome. The wrapper structures the instruction for the main ChatGPT conversation.</p></div></div>
+        <div class="command-layout">
+          <div class="panel command-panel"><div class="panel-head"><div><b>New founder instruction</b><small>Prepare a structured handoff</small></div><span class="tiny-tag">COMMAND WRAPPER</span></div>
+            <label for="command-title">Assignment title</label><input id="command-title" placeholder="e.g. Evaluate three business opportunities">
+            <label for="command-body">What needs to be done?</label><textarea id="command-body" rows="7" placeholder="Describe the objective, context, constraints and expected result…"></textarea>
+            <div class="form-row"><div><label for="command-dept">Lead department</label><select id="command-dept"></select></div><div><label for="command-priority">Priority</label><select id="command-priority"><option>P1 — High</option><option selected>P2 — Normal</option><option>P3 — Exploratory</option><option>P0 — Critical</option></select></div></div>
+            <label for="command-output">Expected deliverable</label><input id="command-output" placeholder="e.g. Evidence-backed report and recommendation">
+            <div class="command-actions"><button class="primary-button" id="copy-command">Copy structured command ↗</button><button class="outline-button" id="clear-command">Clear</button></div><div id="command-feedback" class="feedback" aria-live="polite">Copy the command, then paste it into this COMMONWORKS Founder Office chat. This website cannot inject messages into an existing ChatGPT conversation.</div>
+          </div>
+          <aside class="panel handoff-panel"><div class="eyebrow">HANDOFF ROUTE</div><div class="handoff-step"><span>01</span><div><b>Compose</b><small>Structure the founder's objective.</small></div></div><div class="handoff-step"><span>02</span><div><b>Submit in main chat</b><small>Paste the copied instruction into the Founder Office conversation.</small></div></div><div class="handoff-step"><span>03</span><div><b>Coordinate & execute</b><small>Founder Office assigns specialist roles and performs the work using available tools.</small></div></div><div class="handoff-step"><span>04</span><div><b>Record & verify</b><small>Update the repository task record and deliverable links.</small></div></div><a class="repo-link dark-link" href="https://chatgpt.com/" target="_blank" rel="noreferrer">Open ChatGPT ↗</a></aside>
+        </div>
+      </section>
+      <section class="view" id="view-usage">
+        <div class="page-heading"><div><div class="eyebrow">RESOURCE OPTIMISATION</div><h1>AI efficiency<span>.</span></h1><p class="subhead">A provider-independent foundation for measuring useful work against model and token cost.</p></div><span class="count-chip">INSTRUMENTATION READY / NOT CONNECTED</span></div>
+        <div class="usage-grid"><article class="metric"><span class="metric-label">TOKENS TRACKED</span><strong>—</strong><small>No provider telemetry connected</small></article><article class="metric"><span class="metric-label">API SPEND</span><strong>R0*</strong><small>*No API usage recorded here</small></article><article class="metric"><span class="metric-label">MODEL PROVIDERS</span><strong>04</strong><small>Adapters planned</small></article></div>
+        <div class="panel"><div class="panel-head"><div><b>Tokenmaxxing policy</b><small>Optimise cost without degrading answer quality</small></div></div><div class="efficiency-list"><div><b>01 / Route by task complexity</b><p>Use smaller, cheaper or local models for routine classification and summarisation; reserve stronger models for high-stakes reasoning.</p></div><div><b>02 / Retrieve only relevant context</b><p>Keep durable knowledge in files and retrieve the smallest useful sections instead of repeatedly sending the full history.</p></div><div><b>03 / Reuse verified work</b><p>Cache stable research and outputs with source dates; refresh when evidence becomes stale.</p></div><div><b>04 / Measure cost per accepted deliverable</b><p>Track input/output tokens, retries, latency, estimated cost and quality acceptance by provider and task type.</p></div></div></div>
+        <div class="note">No API keys are stored in this website. Live multi-provider execution requires a protected backend or local gateway. Provider adapters and telemetry schemas are documented in the repository.</div>
+      </section>
+      <section class="view" id="view-activity">
+        <div class="page-heading"><div><div class="eyebrow">AUDIT TRAIL</div><h1>Activity & alerts<span>.</span></h1><p class="subhead">Events and decisions that require founder attention.</p></div><button class="outline-button" id="refresh-data">↻ Refresh records</button></div>
+        <div class="panel"><div class="panel-head"><div><b>Current alerts</b><small>Derived from repository state and integration limitations</small></div></div><div id="alerts-list" class="alert-list"></div></div>
+        <div class="panel activity-panel"><div class="panel-head"><div><b>Recent recorded activity</b><small>Repository-backed milestones</small></div></div><div id="activity-list"></div></div>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>
