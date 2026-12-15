@@ -17,9 +17,9 @@
       "title": "Discover and shape one evidence-backed venture idea",
       "priority": "P1",
       "lead": "Founder Office + all departments",
-      "status": "In progress",
-      "review": "Discovery review",
-      "detail": "Seven-department swarm comparing opportunity hypotheses, selecting one concept and preparing an R0 validation plan."
+      "status": "In review",
+      "review": "Founder decision",
+      "detail": "Discovery report drafted. Provisional concept: CloseLoop managed admin desk. Awaiting approval for customer validation; no active venture admitted."
     },
     {
       "id": "CW-002",
@@ -193,6 +193,11 @@
     ]
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "title": "CW-004 discovery report prepared",
+      "detail": "Swarm recommends testing a managed job-to-payment admin service before building software. Competitor review found several existing field-service apps; demand and willingness to pay remain unvalidated."
+    },
     {
       "date": "2026-12-15",
       "title": "CW-004 venture idea discovery swarm initiated",
