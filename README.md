@@ -4,8 +4,6 @@
 
 COMMONWORKS is the operating system for a founder-led organisation. It brings strategy, research, product development, creative production, commercial thinking and operations into one coordinated environment.
 
-The organisation is designed to begin lean: clear responsibilities, documented work, disciplined decisions and useful outputs before software complexity or automation.
-
 ## Start here
 
 1. Read the [Charter](CHARTER.md).
@@ -13,8 +11,8 @@ The organisation is designed to begin lean: clear responsibilities, documented w
 3. Follow the [Guardrails](GUARDRAILS.md).
 4. Review the [portfolio register](portfolio/venture-register.md) and [priorities](portfolio/priorities.md).
 5. Use the [task register](operations/task-register.md) to track work.
-6. Use the [task brief](templates/task-brief.md) and [department handoff](templates/department-handoff.md) templates.
-7. Review [project execution](operations/project-execution.md) and [knowledge management](knowledge/knowledge-management.md).
+6. Open the [Founder Dashboard](dashboard/index.html) for work visualisation and command preparation.
+7. Read [Dashboard Operations](docs/DASHBOARD-OPERATIONS.md) and [AI Orchestration Architecture](docs/AI-ORCHESTRATION-ARCHITECTURE.md).
 
 ## Operating structure
 
@@ -28,6 +26,10 @@ COMMONWORKS begins with no active ventures, no assumed customers, no inherited c
 
 Previous projects, including SmartMarks and 7TEN, may be referenced as examples or historical case studies. They are not active COMMONWORKS ventures unless the founder explicitly admits them to the portfolio.
 
+## Current stage
+
+**Foundation v3 — dashboard and integration foundation.** The operating framework is documented and the first repository-backed dashboard is implemented. The next priority is to run a real founder-directed assignment through the system and refine the workflow using evidence.
+
 ## Working principles
 
 - Evidence before confidence.
@@ -39,22 +41,22 @@ Previous projects, including SmartMarks and 7TEN, may be referenced as examples 
 - Prefer free, simple and maintainable tools.
 - Never claim work is complete without verifiable evidence.
 
-## Current stage
-
-**Foundation v2 — operating system ready for pilot.** The command, assignment, execution, quality and knowledge protocols are documented. The first real assignment will test the workflow. Dashboard and automation remain deferred until actual usage establishes requirements.
-
 ## Repository map
 
-- CHARTER.md — purpose, principles and structure.
-- FOUNDER-OFFICE.md — central coordination function.
-- FOUNDER-COMMAND-PROTOCOL.md — how founder instructions are handled.
-- GUARDRAILS.md — authority, approvals and safety boundaries.
-- departments/ — seven specialist department mandates.
-- portfolio/ — venture register and priorities.
-- operations/ — task, assignment, execution, QA and reporting procedures.
-- ventures/_template/ — reusable venture workspace.
-- templates/ — reusable briefs, handoffs and reports.
-- knowledge/ — research foundations, knowledge management and lessons.
+- `CHARTER.md`, `FOUNDER-OFFICE.md`, `FOUNDER-COMMAND-PROTOCOL.md` — purpose, coordination and command handling.
+- `GUARDRAILS.md` — authority, approvals and safety boundaries.
+- `departments/` — seven specialist department mandates.
+- `portfolio/` — venture register and priorities.
+- `operations/` — task, assignment, execution, QA and reporting procedures.
+- `dashboard/` — Founder Office website, data and interactions.
+- `docs/` — dashboard operations and AI orchestration architecture.
+- `ventures/_template/` — reusable venture workspace.
+- `templates/` — reusable briefs, handoffs and reports.
+- `knowledge/` — research foundations, knowledge management and lessons.
+
+## Deployment
+
+See [Dashboard Operations](docs/DASHBOARD-OPERATIONS.md). GitHub Pages must be enabled using the GitHub Actions deployment source before the website is publicly available. A successful commit alone does not prove deployment.
 
 ## Change control
 
