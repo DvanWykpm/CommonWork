@@ -26,9 +26,9 @@
       "title": "Build the COMMONWORKS dashboard and integration foundation",
       "priority": "P1",
       "lead": "Product & Technology",
-      "status": "In progress",
+      "status": "Done",
       "review": "Initial implementation",
-      "detail": "Deliver the repository-backed control room, agent role directory, command wrapper, operating architecture and deployment workflow."
+      "detail": "Dashboard v1 and supporting architecture committed and verified in the repository."
     }
   ],
   "departments": [
@@ -184,6 +184,11 @@
     ]
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "title": "Dashboard v1 committed and verified",
+      "detail": "Dashboard files, agent role registry, command wrapper, growth intelligence, orchestration specification and Pages workflow are present in the repository."
+    },
     {
       "date": "2026-12-15",
       "title": "Dashboard implementation initiated",
