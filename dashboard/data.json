@@ -8,10 +8,19 @@
     "policy": "Clean slate. Historical projects are not active ventures unless explicitly admitted by the founder."
   },
   "focus": {
-    "title": "Run the first real founder-directed assignment through the operating system.",
-    "description": "The core framework is documented. Test the workflow in practice, identify friction and refine the process before expanding automation."
+    "title": "Discover and shape one evidence-backed venture idea.",
+    "description": "Cross-department swarm is evaluating customer problems, commercial potential, R0 feasibility and a no-spend validation route."
   },
   "tasks": [
+    {
+      "id": "CW-004",
+      "title": "Discover and shape one evidence-backed venture idea",
+      "priority": "P1",
+      "lead": "Founder Office + all departments",
+      "status": "In progress",
+      "review": "Discovery review",
+      "detail": "Seven-department swarm comparing opportunity hypotheses, selecting one concept and preparing an R0 validation plan."
+    },
     {
       "id": "CW-002",
       "title": "Run the first real founder-directed assignment through the operating system",
@@ -184,6 +193,11 @@
     ]
   ],
   "activity": [
+    {
+      "date": "2026-12-15",
+      "title": "CW-004 venture idea discovery swarm initiated",
+      "detail": "Founder authorised a cross-department opportunity discovery task. No venture admitted to the portfolio yet."
+    },
     {
       "date": "2026-12-15",
       "title": "Dashboard v1 committed and verified",
