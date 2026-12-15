@@ -6,7 +6,13 @@ This is the central record of COMMONWORKS assignments. Keep entries concise; det
 
 | ID | Task | Priority | Lead | Status | Due / review |
 |---|---|---|---|---|---|
-| CW-001 | Establish Foundation v1 repository structure and operating documents | P1 | Founder Office | In progress | On completion |
+| CW-002 | Run the first real founder-directed assignment through the operating system | P1 | Founder Office | Ready | On selection of assignment |
+
+## Completed tasks
+
+| ID | Task | Lead | Outcome |
+|---|---|---|---|
+| CW-001 | Establish COMMONWORKS Foundation v1 and v2 repository operating framework | Founder Office | Governance, departments, operating procedures, templates and venture workspace committed to GitHub |
 
 ## Task status definitions
 
@@ -28,8 +34,8 @@ This is the central record of COMMONWORKS assignments. Keep entries concise; det
 
 ## Adding a task
 
-1. Assign a unique ID, for example `CW-002`.
-2. Create a task brief using `../templates/task-brief.md` when the work is substantial.
+1. Assign a unique ID, for example CW-003.
+2. Create a task brief using templates/task-brief.md when the work is substantial.
 3. Set priority, lead department, status and expected outcome.
 4. Record dependencies and approval needs.
 5. Update status when work changes.
