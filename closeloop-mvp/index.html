@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#a3242c">
+<meta name="description" content="CloseLoop — keep every job moving from enquiry to payment.">
+<title>CloseLoop — Revenue Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<a class="brand" href="#"><span class="brand-symbol">C<span>.</span></span><span><b>CLOSELOOP</b><small>REVENUE DESK</small></span></a>
+<div class="workspace-label">WORKSPACE</div>
+<nav>
+<button class="nav active" data-view="overview"><span>◫</span> Overview</button>
+<button class="nav" data-view="customers"><span>♙</span> Customers</button>
+<button class="nav" data-view="jobs"><span>▤</span> Jobs & quotes</button>
+<button class="nav" data-view="invoices"><span>▧</span> Invoices</button>
+<button class="nav" data-view="followups"><span>↗</span> Follow-up desk <i id="followup-count">0</i></button>
+</nav>
+<div class="sidebar-bottom">
+<div class="local-state"><span></span><div><b>Private demo workspace</b><small>Saved in this browser only</small></div></div>
+<button class="nav" data-view="settings"><span>⚙</span> Data & settings</button>
+<div class="side-note">CLOSELOOP / EARLY ACCESS<br>PRODUCT BUILD 0.1</div>
+</div>
+</aside>
+<main class="main">
+<header class="topbar"><div><span class="crumb">CLOSELOOP</span><span class="slash">/</span><b id="view-name">Overview</b></div><div class="top-right"><span class="demo-tag">DEMO MODE</span><button class="button primary small" data-modal="job">＋ New job</button></div></header>
+<div class="content">
+<section class="view active" id="view-overview">
+<div class="heading"><div><div class="eyebrow">THE REVENUE DESK</div><h1>Nothing slips<br><em>through the cracks.</em></h1><p>One clear view of the work that needs quoting, completing, invoicing and following up.</p></div><div class="heading-date" id="today"></div></div>
+<div class="metrics" id="metrics"></div>
+<div class="section-head"><div><div class="eyebrow">ACTION FIRST</div><h2>Where attention is needed</h2></div><button class="link-button" data-view-go="followups">Open follow-up desk ↗</button></div>
+<div class="attention-grid" id="attention"></div>
+<div class="section-head"><div><div class="eyebrow">PIPELINE</div><h2>Recent work</h2></div><button class="link-button" data-view-go="jobs">All jobs →</button></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>JOB / CUSTOMER</th><th>STATUS</th><th>VALUE</th><th>NEXT ACTION</th></tr></thead><tbody id="recent-jobs"></tbody></table></div></div>
+<div class="disclaimer">Demo records are fictional. Data is stored locally in this browser; it is not synced, backed up or shared with a business account.</div>
+</section>
+<section class="view" id="view-customers">
+<div class="page-heading"><div><div class="eyebrow">RELATIONSHIPS</div><h1>Customers<span>.</span></h1><p>Keep customer details connected to the work and money they generate.</p></div><button class="button primary" data-modal="customer">＋ Add customer</button></div>
+<div class="toolbar"><input id="customer-search" placeholder="Search customers…" type="search"></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>CUSTOMER</th><th>CONTACT</th><th>JOBS</th><th>OUTSTANDING</th><th></th></tr></thead><tbody id="customer-rows"></tbody></table></div></div>
+</section>
+<section class="view" id="view-jobs">
+<div class="page-heading"><div><div class="eyebrow">DELIVERY PIPELINE</div><h1>Jobs & quotes<span>.</span></h1><p>Track each piece of work from enquiry to completion—and make sure completed work gets invoiced.</p></div><button class="button primary" data-modal="job">＋ New job</button></div>
+<div class="toolbar"><input id="job-search" placeholder="Search jobs or customers…" type="search"><select id="job-filter"><option value="all">All statuses</option><option>Enquiry</option><option>Quote sent</option><option>Scheduled</option><option>In progress</option><option>Completed</option><option>Invoiced</option></select></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>JOB</th><th>CUSTOMER</th><th>STATUS</th><th>VALUE</th><th>CREATED</th><th></th></tr></thead><tbody id="job-rows"></tbody></table></div></div>
+</section>
+<section class="view" id="view-invoices">
+<div class="page-heading"><div><div class="eyebrow">CASH COLLECTION VISIBILITY</div><h1>Invoices<span>.</span></h1><p>See what has been invoiced, what has been paid and what needs attention.</p></div></div>
+<div class="metrics compact" id="invoice-metrics"></div>
+<div class="toolbar"><input id="invoice-search" placeholder="Search invoices or customers…" type="search"><select id="invoice-filter"><option value="all">All invoices</option><option>Unpaid</option><option>Overdue</option><option>Paid</option></select></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>INVOICE</th><th>CUSTOMER</th><th>ISSUED</th><th>DUE</th><th>AMOUNT</th><th>STATUS</th><th></th></tr></thead><tbody id="invoice-rows"></tbody></table></div></div>
+</section>
+<section class="view" id="view-followups">
+<div class="page-heading"><div><div class="eyebrow">NEXT BEST ACTION</div><h1>Follow-up desk<span>.</span></h1><p>A practical queue of work that could otherwise be forgotten. Review every message before sending.</p></div></div>
+<div class="attention-grid followup-intro" id="followup-summary"></div>
+<div class="panel"><div class="panel-head"><div><b>Today's action queue</b><small>Suggested actions from your local records</small></div><span class="demo-tag">OWNER REVIEW REQUIRED</span></div><div id="followup-rows" class="followup-list"></div></div>
+</section>
+<section class="view" id="view-settings">
+<div class="page-heading"><div><div class="eyebrow">CONTROL & PORTABILITY</div><h1>Data & settings<span>.</span></h1><p>Your records remain in this browser until you export them. This build has no login or cloud sync.</p></div></div>
+<div class="settings-grid">
+<div class="panel setting-card"><div class="eyebrow">BACKUP</div><h3>Take your data with you.</h3><p>Export a JSON backup to preserve customers, jobs and invoices. Import a previous backup to restore it in this browser.</p><div class="button-row"><button class="button primary" id="export-json">Export backup</button><label class="button secondary file-button">Import backup<input id="import-json" type="file" accept="application/json"></label></div></div>
+<div class="panel setting-card"><div class="eyebrow">REPORTING</div><h3>Export your records.</h3><p>Download a spreadsheet-friendly CSV of your current jobs and invoices.</p><button class="button secondary" id="export-csv">Export CSV</button></div>
+<div class="panel setting-card"><div class="eyebrow">DEMO DATA</div><h3>Start with a clean workspace.</h3><p>Restore the fictional sample records used to demonstrate the product.</p><button class="button secondary" id="reset-demo">Reset demo data</button></div>
+<div class="panel setting-card"><div class="eyebrow">INTEGRATIONS</div><h3>Not connected yet.</h3><p>Gmail, WhatsApp, accounting packages and shared team access are not connected in this prototype. No credentials are stored here.</p><ul class="integration-list"><li><span class="state-dot"></span> Email sending — draft only</li><li><span class="state-dot"></span> WhatsApp — manual handoff only</li><li><span class="state-dot"></span> Cloud database — not configured</li><li><span class="state-dot"></span> Multi-user access — not configured</li></ul></div>
+</div>
+<div class="privacy-note"><b>Privacy boundary</b><p>Do not enter real customer information into this prototype. It has no authentication, encryption layer, server-side access control or tested POPIA compliance. Use fictional records until a secure backend is implemented and reviewed.</p></div>
+</section>
+</div>
+</main>
+</div>
+<div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-head"><div><div class="eyebrow">REVENUE DESK</div><h2 id="modal-title">New record</h2></div><button class="close-button" id="close-modal" aria-label="Close">×</button></div><form id="record-form"><div id="form-fields"></div><div class="modal-actions"><button type="button" class="button secondary" id="cancel-modal">Cancel</button><button class="button primary" type="submit">Save record</button></div></form></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
